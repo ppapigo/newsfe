@@ -1,0 +1,9 @@
+server:
+  port: 8092
+
+spring:
+  application:
+    name: newsfe
+
+news-server:
+  base-url: http://localhost:8091/api/news
